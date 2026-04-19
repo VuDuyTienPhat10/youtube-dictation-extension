@@ -1,0 +1,88 @@
+.dictation-container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+.dictation-input {
+    flex-grow: 1;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    color: #030303;
+    font-size: 1.3rem;
+    font-family: 'Roboto', Arial, sans-serif;
+    transition: all 0.3s ease;
+    width: 70%;
+}
+
+/* Match YouTube Dark Mode dynamically */
+html[dark] .dictation-input,
+body[dark] .dictation-input {
+    border-color: #3f3f3f;
+    background: #121212;
+    color: #fff;
+}
+
+.dictation-input:focus {
+    outline: none;
+    border-color: #065fd4 !important;
+    box-shadow: 0 0 0 2px rgba(6, 95, 212, 0.2);
+}
+
+.dictation-input.correct {
+    background-color: #e6ffed !important;
+    border-color: #2ba640 !important;
+    color: #1a7f37 !important;
+}
+
+html[dark] .dictation-input.correct,
+body[dark] .dictation-input.correct {
+    background-color: #0e3015 !important;
+    color: #3fb950 !important;
+}
+
+.dictation-input.incorrect {
+    background-color: #ffebe9 !important;
+    border-color: #cf222e !important;
+    color: #a40e26 !important;
+}
+
+html[dark] .dictation-input.incorrect,
+body[dark] .dictation-input.incorrect {
+    background-color: #4a0f16 !important;
+    color: #ff7b72 !important;
+}
+
+.dictation-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.4rem;
+    padding: 4px;
+    border-radius: 50%;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: inherit;
+}
+
+.dictation-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+html[dark] .dictation-btn:hover,
+body[dark] .dictation-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.dictation-feedback {
+    font-size: 1.4rem;
+    min-width: 20px;
+    text-align: center;
+}

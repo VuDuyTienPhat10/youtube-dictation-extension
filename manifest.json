@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Dictation Practice",
+  "version": "1.0",
+  "description": "Practice your dictation directly inside YouTube transcripts!",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
